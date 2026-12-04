@@ -2,7 +2,7 @@
 
 Welcome to my **Advent of Cyber 2026** (*127.0.0.1 Alone*) repository. This repository contains my daily summaries, methodology notes, and step-by-step walkthroughs as I help McSkidy defend Wareville across 24 days of hands-on cybersecurity challenges.
 
-🔗 **Official Event:** [TryHackMe Advent of Cyber 2026]([https://tryhackme.com](https://tryhackme.com/adventofcyber26))
+🔗 **Official Event:** [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
 
 ---
 
