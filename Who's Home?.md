@@ -2,6 +2,9 @@
 
 > **Storyline:** McSkidy isn't alone in Wareville. By auditing local user accounts and Windows Event Logs, she needs to identify and lock out an unauthorized intruder.
 
+**Room Link:** [Day 1: Who's Home?](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91)
+
+
 ---
 
 ## 🎯 Objectives
