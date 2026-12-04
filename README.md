@@ -2,7 +2,7 @@
 
 Welcome to my **Advent of Cyber 2026** (*127.0.0.1 Alone*) repository. This repository contains my daily summaries, methodology notes, and step-by-step walkthroughs as I help McSkidy defend Wareville across 24 days of hands-on cybersecurity challenges.
 
-🔗 **Official Event:** [TryHackMe Advent of Cyber 2026](https://tryhackme.com)
+🔗 **Official Event:** [TryHackMe Advent of Cyber 2026]([https://tryhackme.com](https://tryhackme.com/adventofcyber26))
 
 ---
 
@@ -14,11 +14,11 @@ Welcome to my **Advent of Cyber 2026** (*127.0.0.1 Alone*) repository. This repo
 
 ### Day 02: Key Under the Mat
 * **Info:** Evaluated password cracking prioritization, used social media OSINT to crack weak elf passwords, and mitigated credential stuffing attacks using a password manager, unique high-entropy passwords, and MFA.
-* **Walkthrough:** [Day-02-Key-Under-the-Mat/README.md](./Day-02-Key-Under-the-Mat/README.md)
+* **Walkthrough:** [Day-02-Key-Under-the-Mat](./Key%20Under%20the%20Mat.md)
 
 ### Day 03: Gone Phishing
 * **Info:** Investigated a holiday phishing campaign targeting Wareville by verifying sender email addresses for typosquatting, inspecting destination URLs, identifying urgency triggers, and classifying suspicious emails in the inbox simulator.
-* **Walkthrough:** [Day-03-Gone-Phishing/README.md](./Day-03-Gone-Phishing/README.md)
+* **Walkthrough:** [Day-03-Gone-Phishing](./Gone%20Phishing.md)
 
 ---
 
