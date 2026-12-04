@@ -10,7 +10,7 @@ Welcome to my **Advent of Cyber 2026** (*127.0.0.1 Alone*) repository. This repo
 
 ### Day 01: Who's Home?
 * **Info:** Audited local Windows user accounts (`lusrmgr.msc`) and Security Event Logs (`Event ID 4720` & `4624`) to uncover an unauthorized administrator account (`betti_user`) logging in remotely late at night, then disabled the rogue account.
-* **Walkthrough:** [Day-01-Whos-Home/README.md](./Whos-Home?.md)
+* **Walkthrough:** [Day 01 Who's Home](./Who's Home?.md)
 
 ### Day 02: Key Under the Mat
 * **Info:** Evaluated password cracking prioritization, used social media OSINT to crack weak elf passwords, and mitigated credential stuffing attacks using a password manager, unique high-entropy passwords, and MFA.
