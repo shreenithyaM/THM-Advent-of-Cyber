@@ -32,8 +32,6 @@
 ---
 
 ### 🚩 Flags & Answers
-- **Command to check how long a Linux system has been running:** `uptime -p`
-- **Command used to change the current directory:** `cd`
 - **Secret revealed in the script file (`call-ecto1.sh`):** `THM{REDACTED}`
 
 ---
