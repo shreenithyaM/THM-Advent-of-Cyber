@@ -20,19 +20,18 @@ Welcome to my **Advent of Cyber 2026** (*127.0.0.1 Alone*) repository. This repo
 * **Info:** Investigated a holiday phishing campaign targeting Wareville by verifying sender email addresses for typosquatting, inspecting destination URLs, identifying urgency triggers, and classifying suspicious emails in the inbox simulator.
 * **Walkthrough:** [Day-03-Gone-Phishing](./Gone%20Phishing.md)
 
----
+### Day 04: /home Alone
+* **Info:** Audited a forgotten Ubuntu test server (`ECTO1-WEB`) in the Wareville Data Centre using core Linux CLI commands (`ls -la`, `cd`, `cat`, `uptime -p`, `df -h`, `systemctl`) to inspect system health, active services, and an old chatbot script.
+* **Walkthrough:** [Day-04-Home-Alone](./home%20Alone.md)
 
-### Day 04: Coming Soon
-* **Info:** *Challenge unlocks December 4 — details and key takeaways will be added here.*
-* **Walkthrough:** [Day-04/README.md](./Day-04/README.md)
+### Day 05: Open House
+* **Info:** Conducted passive OSINT reconnaissance against the Wareville Gazette website by mapping staff directories, uncovering an unlinked `/archive/` path in `robots.txt`, and extracting author metadata from a PDF report with `exiftool`.
+* **Walkthrough:** [Day-05-Open-House](./Open%20House.md)
 
-### Day 05: Coming Soon
-* **Info:** *Challenge unlocks December 5 — details and key takeaways will be added here.*
-* **Walkthrough:** [Day-05/README.md](./Day-05/README.md)
+### Day 06: hLLM Alone
+* **Info:** Explored Large Language Model fundamentals—including next-token prediction and AI hallucinations—by using the ELF and AIDE assistants to triage suspicious emails, verify phishing verdicts against raw indicators, and research infrastructure defenses.
+* **Walkthrough:** [Day-06-hLLM-Alone](./hLLM%20Alone.md)
 
-### Day 06: Coming Soon
-* **Info:** *Challenge unlocks December 6 — details and key takeaways will be added here.*
-* **Walkthrough:** [Day-06/README.md](./Day-06/README.md)
 
 ### Day 07: Coming Soon
 * **Info:** *Challenge unlocks December 7 — details and key takeaways will be added here.*
