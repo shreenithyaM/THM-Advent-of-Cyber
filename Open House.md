@@ -2,7 +2,7 @@
 
 **Storyline:** Every personalized phishing email begins with public details left out in the open. Investigating the Wareville Gazette website like an attacker, we uncover exposed staff directories, an unlinked `/archive/` folder via `robots.txt`, and hidden document metadata that reveal how attackers gather intel for spear-phishing.
 
-**Room Link:** [Day 5: Open House](https://tryhackme.com/adventofcyber26)
+**Room Link:** [Day 5: Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy)
 
 ---
 
